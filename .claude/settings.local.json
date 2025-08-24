@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.illinoislottery.com)",
+      "WebSearch",
+      "WebFetch(domain:apify.com)",
+      "WebFetch(domain:www.magayo.com)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "WebFetch(domain:www.texaslottery.com)",
+      "Bash(curl:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
